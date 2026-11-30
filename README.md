@@ -22,7 +22,8 @@ LICENSE
 - **Patch** (`0.1.0` → `0.1.1`): Fehlerbehebungen, keine neuen Inhalte.
 - **Minor** (`0.1.1` → `0.2.0`): neue Level, Features oder größere Inhalte.
 - **Major** (`→ 1.0.0`): nur nach ausdrücklicher Absprache mit dem Nutzer.
-- Eine veröffentlichte Version wird **nie** überschrieben, geändert oder gelöscht. Ist ein Build fehlerhaft, wird eine neue, höhere Version veröffentlicht.
+- Eine veröffentlichte Version wird nie überschrieben oder geändert. Ist ein Build fehlerhaft, wird eine neue, höhere Version veröffentlicht.
+- Im Repo liegt immer nur die neueste Version. Sobald eine neue Version für alle Plattformen vorliegt, werden ältere Versionen gelöscht (Ordner und Eintrag in `versions.json`). Das macht das Publish-Skript automatisch. Der Launcher braucht nur `latest`, um Updates zu erkennen.
 - Linux und Windows bekommen dieselbe Versionsnummer. Für jede Version werden beide Plattformen veröffentlicht. Fehlt eine Plattform bei der neuesten Version, bekommt deren Launcher kein Update.
 - `latest` in `versions.json` ist automatisch die höchste Version, für die mindestens eine Plattform vorliegt.
 
@@ -56,11 +57,11 @@ LICENSE
 
 - Nie eigenmächtig committen oder pushen. Erst den Nutzer fragen. Eine Zustimmung gilt nur für den genannten Vorgang.
 - Keine neuen Branches anlegen. Arbeiten auf `main`.
-- Bestehende Versionsordner nie ändern oder löschen.
+- Bestehende Versionsordner nie ändern. Ältere Versionen löscht nur das Publish-Skript, sobald die neue Version komplett ist.
 - `versions.json` nicht von Hand bearbeiten, immer das Publish-Skript verwenden.
 - Keine Zugangsdaten, Tokens oder persönlichen Daten in Dateien oder Commits.
 - Keine Commit-Zeilen wie `Co-Authored-By` hinzufügen, außer der Nutzer verlangt sie.
 
 ## Was der Launcher damit macht
 
-Der Launcher lädt regelmäßig `versions.json`. Ist `latest` höher als die installierte Version, zeigt er ein Update an. Die Installation landet im gewählten Ordner. Ältere Versionen löscht der Launcher nach einem erfolgreichen Update lokal. Im Repo bleiben alle Versionen erhalten.
+Der Launcher lädt regelmäßig `versions.json`. Ist `latest` höher als die installierte Version, zeigt er ein Update an. Die Installation landet im gewählten Ordner. Ältere Versionen löscht der Launcher nach einem erfolgreichen Update lokal. Im Repo liegt nur die neueste Version.
