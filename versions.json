@@ -1,26 +1,6 @@
 {
   "latest": "0.2.5",
   "versions": {
-    "0.2.4": {
-      "linux": {
-        "size": 152028730,
-        "sha256": "527bb4f017a1edd06723f9a486762b64b5630e8795d9c2262fbebf52f09f065e",
-        "parts": [
-          "0.2.4/backrooms-0.2.4-linux.zip.001",
-          "0.2.4/backrooms-0.2.4-linux.zip.002"
-        ],
-        "published": "2026-12-01"
-      },
-      "windows": {
-        "size": 138765466,
-        "sha256": "57789b020b6f61c86e5124fe7622e20faa485382fd02a38672437532dce04c23",
-        "parts": [
-          "0.2.4/backrooms-0.2.4-windows.zip.001",
-          "0.2.4/backrooms-0.2.4-windows.zip.002"
-        ],
-        "published": "2026-12-01"
-      }
-    },
     "0.2.5": {
       "linux": {
         "size": 149925607,
