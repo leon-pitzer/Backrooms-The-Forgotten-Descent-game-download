@@ -14,7 +14,7 @@ launcher/
   launcher-versions.json            Manifest für Updates des Launchers selbst
   <version>/                        z. B. 1.1.0/
     launcher-<version>-linux.AppImage.001 (…002 usw.)
-    launcher-<version>-windows.exe.001 (…002 usw.)
+    launcher-<version>-windows-setup.exe.001 (…002 usw.), die Installations-Exe für Windows
 README.md
 LICENSE
 ```
@@ -77,5 +77,6 @@ Der Launcher aktualisiert sich selbst. Dafür liest er `launcher/launcher-versio
 
 - Hochladen mit `node scripts/publish-launcher.js` im Launcher-Projekt (siehe dessen README). Das Skript schreibt `launcher/launcher-versions.json` und den Ordner `launcher/<version>/` und entfernt ältere Launcher-Versionen, sobald die neueste beide Plattformen hat.
 - Die Version muss der `version` in der `package.json` des Launchers entsprechen.
+- Plattformen im Launcher-Manifest: `linux` (AppImage) und `windows-setup` (Installations-Exe, wird beim Selbstupdate still ausgeführt).
 - Gleiche Regeln wie für das Spiel: nur Zip-/Datei-Teile und das Manifest hochladen, kein Git LFS, nichts von Hand im Manifest ändern, Commit und Push nur nach Zustimmung des Nutzers.
 - Der Launcher liest Manifeste und Teile über die GitHub-API und fällt nur bei Fehlern auf `raw.githubusercontent.com` zurück. Dadurch sind neue Versionen sofort sichtbar.

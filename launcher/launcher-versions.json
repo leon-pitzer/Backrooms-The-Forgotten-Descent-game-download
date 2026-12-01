@@ -1,22 +1,22 @@
 {
-  "latest": "1.1.0",
+  "latest": "1.2.0",
   "versions": {
-    "1.1.0": {
+    "1.2.0": {
       "linux": {
-        "size": 125425422,
-        "sha256": "2e0e324653b86a6e42f77eab355587bb6069be4663d9694cc3034f11a509d420",
+        "size": 125425423,
+        "sha256": "f64db1dd7c239d752476ac2566d49a7c5a0856518bc0d61486a5487f24f0bb9c",
         "parts": [
-          "launcher/1.1.0/launcher-1.1.0-linux.AppImage.001",
-          "launcher/1.1.0/launcher-1.1.0-linux.AppImage.002"
+          "launcher/1.2.0/launcher-1.2.0-linux.AppImage.001",
+          "launcher/1.2.0/launcher-1.2.0-linux.AppImage.002"
         ],
         "published": "2026-12-01"
       },
-      "windows": {
-        "size": 110142981,
-        "sha256": "f35b71280c66539b789b076872f944aa4d329e5239b1795586eed901327ce0af",
+      "windows-setup": {
+        "size": 121514569,
+        "sha256": "6830a07a61bda8c1b15d2be8d682a7f64479bc23ecab561392e005fc654ec164",
         "parts": [
-          "launcher/1.1.0/launcher-1.1.0-windows.exe.001",
-          "launcher/1.1.0/launcher-1.1.0-windows.exe.002"
+          "launcher/1.2.0/launcher-1.2.0-windows-setup.exe.001",
+          "launcher/1.2.0/launcher-1.2.0-windows-setup.exe.002"
         ],
         "published": "2026-12-01"
       }
