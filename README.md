@@ -10,6 +10,11 @@ versions.json                       Manifest: neueste Version und alle Versionen
   backrooms-<version>-linux.zip.001
   backrooms-<version>-linux.zip.002 (nur wenn nötig)
   backrooms-<version>-windows.zip.001
+launcher/
+  launcher-versions.json            Manifest für Updates des Launchers selbst
+  <version>/                        z. B. 1.1.0/
+    launcher-<version>-linux.AppImage.001 (…002 usw.)
+    launcher-<version>-windows.exe.001 (…002 usw.)
 README.md
 LICENSE
 ```
@@ -65,3 +70,12 @@ LICENSE
 ## Was der Launcher damit macht
 
 Der Launcher lädt regelmäßig `versions.json`. Ist `latest` höher als die installierte Version, zeigt er ein Update an. Die Installation landet im gewählten Ordner. Ältere Versionen löscht der Launcher nach einem erfolgreichen Update lokal. Im Repo liegt nur die neueste Version.
+
+## Launcher-Updates
+
+Der Launcher aktualisiert sich selbst. Dafür liest er `launcher/launcher-versions.json` (gleicher Aufbau wie `versions.json`). Ist dort eine höhere Version als die laufende, lädt er die Teile, prüft die Prüfsumme, ersetzt sich und startet neu.
+
+- Hochladen mit `node scripts/publish-launcher.js` im Launcher-Projekt (siehe dessen README). Das Skript schreibt `launcher/launcher-versions.json` und den Ordner `launcher/<version>/` und entfernt ältere Launcher-Versionen, sobald die neueste beide Plattformen hat.
+- Die Version muss der `version` in der `package.json` des Launchers entsprechen.
+- Gleiche Regeln wie für das Spiel: nur Zip-/Datei-Teile und das Manifest hochladen, kein Git LFS, nichts von Hand im Manifest ändern, Commit und Push nur nach Zustimmung des Nutzers.
+- Der Launcher liest Manifeste und Teile über die GitHub-API und fällt nur bei Fehlern auf `raw.githubusercontent.com` zurück. Dadurch sind neue Versionen sofort sichtbar.

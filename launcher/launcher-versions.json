@@ -1,0 +1,25 @@
+{
+  "latest": "1.1.0",
+  "versions": {
+    "1.1.0": {
+      "linux": {
+        "size": 125425422,
+        "sha256": "2e0e324653b86a6e42f77eab355587bb6069be4663d9694cc3034f11a509d420",
+        "parts": [
+          "launcher/1.1.0/launcher-1.1.0-linux.AppImage.001",
+          "launcher/1.1.0/launcher-1.1.0-linux.AppImage.002"
+        ],
+        "published": "2026-12-01"
+      },
+      "windows": {
+        "size": 110142981,
+        "sha256": "f35b71280c66539b789b076872f944aa4d329e5239b1795586eed901327ce0af",
+        "parts": [
+          "launcher/1.1.0/launcher-1.1.0-windows.exe.001",
+          "launcher/1.1.0/launcher-1.1.0-windows.exe.002"
+        ],
+        "published": "2026-12-01"
+      }
+    }
+  }
+}
