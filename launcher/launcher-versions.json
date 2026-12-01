@@ -1,22 +1,22 @@
 {
-  "latest": "1.2.1",
+  "latest": "1.2.2",
   "versions": {
-    "1.2.1": {
+    "1.2.2": {
       "linux": {
-        "size": 125429545,
-        "sha256": "de92f28630a16e676b53c7a25eff0b3b26f1be2951ae8f6bbe632de9857215f5",
+        "size": 125429561,
+        "sha256": "9e45499d833bd1cc771f0ae164c8d5d8bf97f481bac0be3cabcb838903197332",
         "parts": [
-          "launcher/1.2.1/launcher-1.2.1-linux.AppImage.001",
-          "launcher/1.2.1/launcher-1.2.1-linux.AppImage.002"
+          "launcher/1.2.2/launcher-1.2.2-linux.AppImage.001",
+          "launcher/1.2.2/launcher-1.2.2-linux.AppImage.002"
         ],
         "published": "2026-12-01"
       },
       "windows-setup": {
-        "size": 121517456,
-        "sha256": "5513df4ffc4abe2a7ee95c684238b2a3d82af0ab1ce911337b03d20436666bcb",
+        "size": 121518288,
+        "sha256": "aab72e452363da319fbd8cee1e23ac4083bbed56bc03c4affe277cb42d92fc48",
         "parts": [
-          "launcher/1.2.1/launcher-1.2.1-windows-setup.exe.001",
-          "launcher/1.2.1/launcher-1.2.1-windows-setup.exe.002"
+          "launcher/1.2.2/launcher-1.2.2-windows-setup.exe.001",
+          "launcher/1.2.2/launcher-1.2.2-windows-setup.exe.002"
         ],
         "published": "2026-12-01"
       }
