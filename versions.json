@@ -1,5 +1,5 @@
 {
-  "latest": "0.2.2",
+  "latest": "0.2.3",
   "versions": {
     "0.2.2": {
       "linux": {
@@ -17,6 +17,26 @@
         "parts": [
           "0.2.2/backrooms-0.2.2-windows.zip.001",
           "0.2.2/backrooms-0.2.2-windows.zip.002"
+        ],
+        "published": "2026-12-01"
+      }
+    },
+    "0.2.3": {
+      "linux": {
+        "size": 151955628,
+        "sha256": "1d153bc1105980b27cdc62f15609bc0649a8a10cb4b98d183173b2a5c273dd29",
+        "parts": [
+          "0.2.3/backrooms-0.2.3-linux.zip.001",
+          "0.2.3/backrooms-0.2.3-linux.zip.002"
+        ],
+        "published": "2026-12-01"
+      },
+      "windows": {
+        "size": 138690874,
+        "sha256": "11ddbc2e84c27f5a9bf21054e5d942fa15806a4910ce2408aec47e7b87b4e6e0",
+        "parts": [
+          "0.2.3/backrooms-0.2.3-windows.zip.001",
+          "0.2.3/backrooms-0.2.3-windows.zip.002"
         ],
         "published": "2026-12-01"
       }
