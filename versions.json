@@ -1,50 +1,6 @@
 {
   "latest": "0.3.2",
   "versions": {
-    "0.3.0": {
-      "linux": {
-        "size": 235279885,
-        "sha256": "05e9c3e5eb969c59f308988a40690262716d8d95318165f4caa55c72010e49ef",
-        "parts": [
-          "0.3.0/backrooms-0.3.0-linux.zip.001",
-          "0.3.0/backrooms-0.3.0-linux.zip.002",
-          "0.3.0/backrooms-0.3.0-linux.zip.003"
-        ],
-        "published": "2026-12-11"
-      },
-      "windows": {
-        "size": 220636662,
-        "sha256": "1789b8f0696b1b0b5b1b180a41960e87355cc5ba2c89bbf520daa90630bc4ea4",
-        "parts": [
-          "0.3.0/backrooms-0.3.0-windows.zip.001",
-          "0.3.0/backrooms-0.3.0-windows.zip.002",
-          "0.3.0/backrooms-0.3.0-windows.zip.003"
-        ],
-        "published": "2026-12-11"
-      }
-    },
-    "0.3.1": {
-      "linux": {
-        "size": 235285028,
-        "sha256": "b9c58e1dba1fc22e13798a5194721a69de29bcf2faf2c399644315e0b32f96d9",
-        "parts": [
-          "0.3.1/backrooms-0.3.1-linux.zip.001",
-          "0.3.1/backrooms-0.3.1-linux.zip.002",
-          "0.3.1/backrooms-0.3.1-linux.zip.003"
-        ],
-        "published": "2026-12-12"
-      },
-      "windows": {
-        "size": 248560733,
-        "sha256": "569e340717272fba050b55fb0ba9fc1caf51d3ee9fbfc0dd764cf093d1e31c07",
-        "parts": [
-          "0.3.1/backrooms-0.3.1-windows.zip.001",
-          "0.3.1/backrooms-0.3.1-windows.zip.002",
-          "0.3.1/backrooms-0.3.1-windows.zip.003"
-        ],
-        "published": "2026-12-12"
-      }
-    },
     "0.3.2": {
       "linux": {
         "size": 231998173,
