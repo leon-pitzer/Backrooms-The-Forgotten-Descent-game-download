@@ -1,38 +1,6 @@
 {
   "latest": "0.3.8",
   "versions": {
-    "0.3.7": {
-      "linux": {
-        "size": 232457889,
-        "sha256": "30c90f981df84ab44ef66a4f3389b04876deb2778614338a5435e4de053157df",
-        "parts": [
-          "0.3.7/backrooms-0.3.7-linux.zip.001",
-          "0.3.7/backrooms-0.3.7-linux.zip.002",
-          "0.3.7/backrooms-0.3.7-linux.zip.003"
-        ],
-        "published": "2026-12-12"
-      },
-      "windows": {
-        "size": 245733164,
-        "sha256": "48c958a3185a98771835f8edce07adfdd725fae49255f83a27ab04d7c48e0859",
-        "parts": [
-          "0.3.7/backrooms-0.3.7-windows.zip.001",
-          "0.3.7/backrooms-0.3.7-windows.zip.002",
-          "0.3.7/backrooms-0.3.7-windows.zip.003"
-        ],
-        "published": "2026-12-12"
-      },
-      "linux-proton": {
-        "size": 245733164,
-        "sha256": "48c958a3185a98771835f8edce07adfdd725fae49255f83a27ab04d7c48e0859",
-        "parts": [
-          "0.3.7/backrooms-0.3.7-windows.zip.001",
-          "0.3.7/backrooms-0.3.7-windows.zip.002",
-          "0.3.7/backrooms-0.3.7-windows.zip.003"
-        ],
-        "published": "2026-12-12"
-      }
-    },
     "0.3.8": {
       "linux": {
         "size": 231910349,
