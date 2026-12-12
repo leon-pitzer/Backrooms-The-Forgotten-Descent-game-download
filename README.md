@@ -21,6 +21,8 @@ LICENSE
 
 `versions.json` wird vom Publish-Skript geschrieben und nie von Hand bearbeitet.
 
+Pro Version gibt es drei Einträge: `linux` (nativ), `windows` und `linux-proton`. Der Eintrag `linux-proton` ist die Windows-Version für Linux-Spieler, die sie über Proton starten (nur damit läuft NVIDIA DLSS). Er zeigt auf dieselben Zip-Teile wie `windows`, im Repo liegt also nichts doppelt.
+
 ## Versionierung
 
 - Format `x.y.z` (SemVer, nur Zahlen, z. B. `0.1.0`). Die Nummer muss der `bundleVersion` in `ProjectSettings/ProjectSettings.asset` des Spielprojekts entsprechen. Sie wird vor dem Bauen gesetzt.
@@ -29,7 +31,7 @@ LICENSE
 - **Major** (`→ 1.0.0`): nur nach ausdrücklicher Absprache mit dem Nutzer.
 - Eine veröffentlichte Version wird nie überschrieben oder geändert. Ist ein Build fehlerhaft, wird eine neue, höhere Version veröffentlicht.
 - Im Repo liegt immer nur die neueste Version. Sobald eine neue Version für alle Plattformen vorliegt, werden ältere Versionen gelöscht (Ordner und Eintrag in `versions.json`). Das macht das Publish-Skript automatisch. Der Launcher braucht nur `latest`, um Updates zu erkennen.
-- Linux und Windows bekommen dieselbe Versionsnummer. Für jede Version werden beide Plattformen veröffentlicht. Fehlt eine Plattform bei der neuesten Version, bekommt deren Launcher kein Update.
+- Linux, Windows und Linux-Proton bekommen dieselbe Versionsnummer. Für jede Version werden alle drei Einträge veröffentlicht. Fehlt eine Plattform bei der neuesten Version, bekommt deren Launcher kein Update.
 - `latest` in `versions.json` ist automatisch die höchste Version, für die mindestens eine Plattform vorliegt.
 
 ## Ablauf zum Hochladen
@@ -45,6 +47,9 @@ LICENSE
 
    node scripts/publish-game.js --version 0.1.0 --platform windows \
      --build ~/Schreibtisch/backrooms-build/Windows \
+     --repo <Pfad zu diesem Repo>
+
+   node scripts/publish-game.js --version 0.1.0 --platform linux-proton \
      --repo <Pfad zu diesem Repo>
    ```
 
