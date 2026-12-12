@@ -1,5 +1,5 @@
 {
-  "latest": "0.4.0",
+  "latest": "0.4.1",
   "versions": {
     "0.4.0": {
       "linux": {
@@ -29,6 +29,38 @@
           "0.4.0/backrooms-0.4.0-windows.zip.001",
           "0.4.0/backrooms-0.4.0-windows.zip.002",
           "0.4.0/backrooms-0.4.0-windows.zip.003"
+        ],
+        "published": "2026-12-12"
+      }
+    },
+    "0.4.1": {
+      "linux": {
+        "size": 232018758,
+        "sha256": "f033e19c25f3e1a0716c2469f00f68e69e1b313f620115c2d5083741ee24da74",
+        "parts": [
+          "0.4.1/backrooms-0.4.1-linux.zip.001",
+          "0.4.1/backrooms-0.4.1-linux.zip.002",
+          "0.4.1/backrooms-0.4.1-linux.zip.003"
+        ],
+        "published": "2026-12-12"
+      },
+      "windows": {
+        "size": 245292684,
+        "sha256": "ae0b9c1b590aa87421605ff460566bd8fa7bb7b2a7549bed0f2893ac39528c43",
+        "parts": [
+          "0.4.1/backrooms-0.4.1-windows.zip.001",
+          "0.4.1/backrooms-0.4.1-windows.zip.002",
+          "0.4.1/backrooms-0.4.1-windows.zip.003"
+        ],
+        "published": "2026-12-12"
+      },
+      "linux-proton": {
+        "size": 245292684,
+        "sha256": "ae0b9c1b590aa87421605ff460566bd8fa7bb7b2a7549bed0f2893ac39528c43",
+        "parts": [
+          "0.4.1/backrooms-0.4.1-windows.zip.001",
+          "0.4.1/backrooms-0.4.1-windows.zip.002",
+          "0.4.1/backrooms-0.4.1-windows.zip.003"
         ],
         "published": "2026-12-12"
       }
